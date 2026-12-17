@@ -6,6 +6,8 @@
 // @author       You
 // @match        https://s1.rchds.hk/edit/form_observation.aspx*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=rchds.hk
+// @updateURL    https://raw.githubusercontent.com/nkt-rs/userscripts/main/s1.rchds.hk/form-observation-helper.user.js
+// @downloadURL  https://raw.githubusercontent.com/nkt-rs/userscripts/main/s1.rchds.hk/form-observation-helper.user.js
 // @grant        none
 // ==/UserScript==
 
@@ -17,7 +19,7 @@
     const ROW_SELECTOR = ".rgMasterTable > tbody > tr[class^='rg']";
     const INPUT_SELECTOR = "td > span > input:not([id$='ClientState']):not([type='hidden'])";
 
-function applyTableLayoutFix() {
+    function applyTableLayoutFix() {
         const styleId = "tm-radgrid-layout-fix";
         if (document.getElementById(styleId)) return;
 
@@ -58,6 +60,7 @@ function applyTableLayoutFix() {
         `;
         (document.head || document.documentElement).appendChild(style);
     }
+
     function isEditableInput(el) {
         if (!el || !el.matches || !el.matches(INPUT_SELECTOR)) return false;
         if (el.disabled || el.readOnly) return false;
