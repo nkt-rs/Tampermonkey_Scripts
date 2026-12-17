@@ -6,8 +6,8 @@
 // @author       You
 // @match        https://s1.rchds.hk/edit/form_observation.aspx*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=rchds.hk
-// @updateURL    https://raw.githubusercontent.com/nkt-rs/userscripts/main/s1.rchds.hk/form-observation-helper.user.js
-// @downloadURL  https://raw.githubusercontent.com/nkt-rs/userscripts/main/s1.rchds.hk/form-observation-helper.user.js
+// @updateURL    https://raw.github.com/nkt-rs/Tampermonkey_Scripts/main/s1.rchds.hk/form-observation-helper.user.js
+// @downloadURL  https://raw.github.com/nkt-rs/Tampermonkey_Scripts/main/s1.rchds.hk/form-observation-helper.user.js
 // @grant        none
 // ==/UserScript==
 
